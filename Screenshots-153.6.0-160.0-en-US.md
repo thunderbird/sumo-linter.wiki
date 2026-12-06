@@ -1,8 +1,8 @@
 # Settings and Account Settings: Thunderbird 153.6.0 and 160.0
 
 Screenshots of every Settings category and Account Settings page, made by
-`tools/checklist/tb_shot.py tour` ([#55](https://github.com/thunderbird/sumo-linter/issues/55), [#56](https://github.com/thunderbird/sumo-linter/issues/56)) and put here by `tb_shot.py wiki` ([#58](https://github.com/thunderbird/sumo-linter/issues/58)).
-The zips are in the releases [screenshots-153.6.0](https://github.com/thunderbird/sumo-linter/releases/tag/screenshots-153.6.0), [screenshots-160.0](https://github.com/thunderbird/sumo-linter/releases/tag/screenshots-160.0).
+`tb_shot.py tour` ([#3](https://github.com/thunderbird/sumo-desktop-shots/issues/3), [#4](https://github.com/thunderbird/sumo-desktop-shots/issues/4)) and put here by `tb_shot.py wiki` ([#6](https://github.com/thunderbird/sumo-desktop-shots/issues/6)).
+The zips are in the releases [screenshots-153.6.0](https://github.com/thunderbird/sumo-desktop-shots/releases/tag/screenshots-153.6.0), [screenshots-160.0](https://github.com/thunderbird/sumo-desktop-shots/releases/tag/screenshots-160.0).
 
 Each row is one step of the tour. A step has the pane as it first shows and the
 same pane with the next item to click outlined. An indented row is an item whose
